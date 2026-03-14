@@ -1,0 +1,64 @@
+td{
+    position: relative;
+    width: 5%;
+    height: 8vh;
+}
+table{
+    width: 100%;
+ 
+}
+.simbolo{
+    font-size: 30px;
+    display: block;
+    text-align: center;
+}
+.nome{
+    display: block;
+    text-align: center;
+}
+.numero{
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    text-align: center;
+}
+.elemento{
+    width: 50px;
+    height: 50px;
+    border: solid 1px;
+}
+.massa{
+    text-align: center;
+    display: block;
+}
+.ametais{
+    background-color: rgb(68, 212, 1);
+}
+.Gasesnobres{
+    background-color: rgb(0, 105, 204);
+}
+.Halogênios{
+    background-color: rgb(1, 225, 255);
+}
+.Semimetais{
+    background-color: rgb(16, 108, 124);
+}
+.Outrosmetais{
+    background-color: rgb(73, 189, 243);
+}
+.Metaistr{
+    background-color: rgb(253, 160, 160);
+}
+.Metaisterra{
+    background-color: rgb(252, 252, 50);
+}
+.metaisalcalinos{
+    background-color: rgb(219, 143, 57);
+}
+.Lantanídeos{
+    background-color: rgb(7, 190, 190);
+}
+.Actinídios{
+    background-color: rgb(182, 114, 182);
+}
+.borderless{border: none;}
